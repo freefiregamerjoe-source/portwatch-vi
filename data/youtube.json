@@ -2,7 +2,7 @@
   "source": "YouTube Data API v3",
   "handle": "@JLXGAMINGYT",
   "channelUrl": "https://www.youtube.com/@JLXGAMINGYT",
-  "updatedAt": "2026-12-19T15:06:06.585Z",
+  "updatedAt": "2026-12-19T19:10:29.021Z",
   "status": "missing_key",
   "message": "Add YOUTUBE_API_KEY under repository Settings → Secrets and variables → Actions."
 }
